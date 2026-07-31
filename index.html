@@ -30,40 +30,43 @@
 
   <!--
     VIDEO BACKGROUND
-    - Put your file at assets/intro.mp4 (see README for exact steps + naming).
+    - Video file: assets/intro.MP4 (matches the filename actually uploaded).
     - Vertical video, ~12s, loops silently, muted + playsinline so it autoplays on phones.
     - assets/hero-poster.jpg (optional) shows for a split second before the video loads.
   -->
   <div class="hero-media" aria-hidden="true">
     <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
-      <source src="assets/intro.mp4" type="video/mp4" />
+      <source src="assets/intro.MP4" type="video/mp4" />
     </video>
     <div class="hero-media__scrim"></div>
   </div>
 
-  <div class="hero-content">
-    <p class="eyebrow eyebrow--onvideo reveal" data-reveal>به نام نامی او</p>
+  <div class="hero-layout">
+    <p class="eyebrow eyebrow--onvideo hero-top reveal" data-reveal>به نام نامی او</p>
 
-    <div class="monogram reveal" data-reveal aria-hidden="true">
-      <span class="monogram__letter">N</span>
-      <span class="monogram__amp">&amp;</span>
-      <span class="monogram__letter">M</span>
+    <div class="hero-middle">
+      <div class="monogram reveal" data-reveal aria-hidden="true">
+        <span class="monogram__letter">N</span>
+        <span class="monogram__amp">&amp;</span>
+        <span class="monogram__letter">M</span>
+      </div>
+
+      <h1 class="hero-names hero-names--onvideo reveal" data-reveal>
+        <span>نگین</span>
+        <span class="hero-amp hero-amp--onvideo" aria-hidden="true">و</span>
+        <span>محمد‌مهدی</span>
+      </h1>
     </div>
 
-    <h1 class="hero-names hero-names--onvideo reveal" data-reveal>
-      <span>نگین</span>
-      <span class="hero-amp hero-amp--onvideo" aria-hidden="true">و</span>
-      <span>محمد‌مهدی</span>
-    </h1>
-
-    <p class="hero-sub hero-sub--onvideo reveal" data-reveal>از ساعت ۱۹ الی پاسی از شب، به صرف شیرینی و شام</p>
-
-    <p class="hero-date hero-date--onvideo reveal" data-reveal>سه‌شنبه، ۱۰ شهریور ۱۴۰۵</p>
-  </div>
-
-  <div class="scroll-cue scroll-cue--onvideo" aria-hidden="true">
-    <span class="scroll-cue__line"></span>
-    <span class="scroll-cue__label">اسکرول کنید</span>
+    <div class="hero-bottom">
+      <p class="hero-families reveal" data-reveal>
+        <span>الماسی</span>
+        <span class="hero-families__sep" aria-hidden="true">&amp;</span>
+        <span>شیری</span>
+      </p>
+      <p class="hero-sub hero-sub--onvideo reveal" data-reveal>از ساعت ۱۹ الی پاسی از شب، به صرف شیرینی و شام</p>
+      <p class="hero-date hero-date--onvideo reveal" data-reveal>سه‌شنبه، ۱۰ شهریور ۱۴۰۵</p>
+    </div>
   </div>
 </section>
 
