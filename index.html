@@ -1,190 +1,309 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<title>نگین &amp; محمدمهدی | دعوت‌نامه عروسی</title>
-<meta name="description" content="با یاری خدا، در جشن ازدواج نگین و محمدمهدی کنارمان باشید." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>نگین &amp; محمدمهدی | دعوت‌نامه عروسی</title>
+    <meta
+      name="description"
+      content="با یاری خدا، در جشن ازدواج نگین و محمدمهدی کنارمان باشید."
+    />
 
-<!-- Open Graph -->
-<meta property="og:title" content="دعوت‌نامه عروسی نگین و محمدمهدی" />
-<meta property="og:description" content="شنبه، ۱۰ شهریور ۱۴۰۵ - عمارت لیان" />
-<meta property="og:type" content="website" />
+    <!-- Open Graph -->
+    <meta property="og:title" content="دعوت‌نامه عروسی نگین و محمدمهدی" />
+    <meta
+      property="og:description"
+      content="شنبه، ۱۰ شهریور ۱۴۰۵ - عمارت لیان"
+    />
+    <meta property="og:type" content="website" />
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;200;300;400;500;600;700;800;900&family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Pinyon+Script&display=swap"
+      rel="stylesheet"
+    />
 
-<link rel="stylesheet" href="styles.css" />
-</head>
-<body>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- decorative grain overlay -->
+    <div class="grain" aria-hidden="true"></div>
 
-<!-- decorative grain overlay -->
-<div class="grain" aria-hidden="true"></div>
+    <!-- progress line -->
+    <div class="progress-track" aria-hidden="true">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
 
-<!-- progress line -->
-<div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
-
-<!-- ============ HERO ============ -->
-<section class="section hero" id="hero">
-
-  <!--
+    <!-- ============ HERO ============ -->
+    <section class="section hero" id="hero">
+      <!--
     VIDEO BACKGROUND
     - Put your file at assets/intro.mp4 (see README for exact steps + naming).
     - Vertical video, ~12s, loops silently, muted + playsinline so it autoplays on phones.
     - assets/hero-poster.jpg (optional) shows for a split second before the video loads.
   -->
-  <div class="hero-media" aria-hidden="true">
-    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
-      <source src="assets/intro.mp4" type="video/mp4" />
-    </video>
-    <div class="hero-media__scrim"></div>
-  </div>
+      <div class="hero-media" aria-hidden="true">
+        <video
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="assets/hero-poster.jpg"
+        >
+          <source src="assets/intro.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-media__scrim"></div>
+      </div>
 
-  <div class="hero-content">
-    <p class="eyebrow eyebrow--onvideo reveal" data-reveal>به نام نامی او</p>
+      <div class="hero-content">
+        <p class="eyebrow eyebrow--onvideo reveal" data-reveal>
+          به نام نامی او
+        </p>
 
-    <div class="monogram reveal" data-reveal aria-hidden="true">
-      <span class="monogram__letter">N</span>
-      <span class="monogram__amp">&amp;</span>
-      <span class="monogram__letter">M</span>
-    </div>
+        <div class="hero-center">
+          <div class="monogram reveal" data-reveal aria-hidden="true">
+            <span class="monogram__letter">N</span>
+            <span class="monogram__amp">&amp;</span>
+            <span class="monogram__letter">M</span>
+          </div>
 
-    <h1 class="hero-names hero-names--onvideo reveal" data-reveal>
-      <span>نگین</span>
-      <span class="hero-amp hero-amp--onvideo" aria-hidden="true">و</span>
-      <span>محمد‌مهدی</span>
-    </h1>
+          <h1 class="hero-names hero-names--onvideo reveal" data-reveal>
+            <span>نگین</span>
+            <span class="hero-amp hero-amp--onvideo" aria-hidden="true">و</span>
+            <span>محمد‌مهدی</span>
+          </h1>
 
-    <p class="hero-sub hero-sub--onvideo reveal" data-reveal>از ساعت ۱۹ الی پاسی از شب، به صرف شیرینی و شام</p>
+          <p class="hero-family hero-names--onvideo">الماسی و شیری</p>
+        </div>
 
-    <p class="hero-date hero-date--onvideo reveal" data-reveal>سه‌شنبه، ۱۰ شهریور ۱۴۰۵</p>
-  </div>
+        <div class="hero-bottom">
+          <p class="hero-sub hero-sub--onvideo reveal" data-reveal>
+            از ساعت ۱۹ الی پاسی از شب، به صرف شیرینی و شام
+          </p>
 
-  <div class="scroll-cue scroll-cue--onvideo" aria-hidden="true">
-    <span class="scroll-cue__line"></span>
-    <span class="scroll-cue__label">اسکرول کنید</span>
-  </div>
-</section>
+          <p class="hero-date hero-date--onvideo reveal" data-reveal>
+            سه‌شنبه، ۱۰ شهریور ۱۴۰۵
+          </p>
+        </div>
+      </div>
 
-<!-- ============ COUNTDOWN ============ -->
-<section class="section countdown-section" id="countdown">
-  <p class="eyebrow reveal" data-reveal>تا آن شب</p>
-  <h2 class="section-title reveal" data-reveal>چه روزهایی مانده</h2>
+      <div class="scroll-cue scroll-cue--onvideo" aria-hidden="true">
+        <span class="scroll-cue__line"></span>
+        <span class="scroll-cue__label">اسکرول کنید</span>
+      </div>
+    </section>
 
-  <div class="countdown reveal" data-reveal>
-    <div class="countdown-unit">
-      <span class="countdown-num" id="cd-days">00</span>
-      <span class="countdown-label">روز</span>
-    </div>
-    <span class="countdown-dot" aria-hidden="true"></span>
-    <div class="countdown-unit">
-      <span class="countdown-num" id="cd-hours">00</span>
-      <span class="countdown-label">ساعت</span>
-    </div>
-    <span class="countdown-dot" aria-hidden="true"></span>
-    <div class="countdown-unit">
-      <span class="countdown-num" id="cd-mins">00</span>
-      <span class="countdown-label">دقیقه</span>
-    </div>
-    <span class="countdown-dot" aria-hidden="true"></span>
-    <div class="countdown-unit">
-      <span class="countdown-num" id="cd-secs">00</span>
-      <span class="countdown-label">ثانیه</span>
-    </div>
-  </div>
+    <!-- ============ COUNTDOWN ============ -->
+    <section class="section countdown-section" id="countdown">
+      <!-- <p class="eyebrow reveal" data-reveal>تا آن شب</p> -->
+      <!-- <h2 class="section-title reveal" data-reveal>چه روزهایی مانده</h2> -->
+      <h2 class="section-title reveal" data-reveal>
+        شمارش معکوس تا آغاز یک خاطره
+      </h2>
 
-  <p class="countdown-note reveal" data-reveal>ساعت ۱۹:۰۰ &middot; ۱ سپتامبر ۲۰۲۶</p>
-</section>
+      <div class="countdown reveal" data-reveal>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-days">00</span>
+          <span class="countdown-label">روز</span>
+        </div>
+        <span class="countdown-dot" aria-hidden="true"></span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-hours">00</span>
+          <span class="countdown-label">ساعت</span>
+        </div>
+        <span class="countdown-dot" aria-hidden="true"></span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-mins">00</span>
+          <span class="countdown-label">دقیقه</span>
+        </div>
+        <span class="countdown-dot" aria-hidden="true"></span>
+        <div class="countdown-unit">
+          <span class="countdown-num" id="cd-secs">00</span>
+          <span class="countdown-label">ثانیه</span>
+        </div>
+      </div>
 
-<!-- ============ PROGRAM / TIMELINE ============ -->
-<section class="section timeline-section" id="program">
-  <p class="eyebrow reveal" data-reveal>برنامه شب</p>
-  <h2 class="section-title reveal" data-reveal>از غروب تا نیمه‌شب</h2>
+      <p class="countdown-note reveal" data-reveal>
+        ساعت ۱۹:۰۰ &middot; ۱ سپتامبر ۲۰۲۶
+      </p>
+    </section>
 
-  <ol class="timeline">
-    <li class="timeline-item reveal" data-reveal>
-      <span class="timeline-time">۱۹:۰۰</span>
-      <span class="timeline-dot" aria-hidden="true"></span>
-      <span class="timeline-text">جشن عقد</span>
-    </li>
-    <li class="timeline-item reveal" data-reveal>
-      <span class="timeline-time">۲۰:۰۰</span>
-      <span class="timeline-dot" aria-hidden="true"></span>
-      <span class="timeline-text">عکاسی</span>
-    </li>
-    <li class="timeline-item reveal" data-reveal>
-      <span class="timeline-time">۲۱:۰۰</span>
-      <span class="timeline-dot" aria-hidden="true"></span>
-      <span class="timeline-text">شام و پذیرایی</span>
-    </li>
-    <li class="timeline-item timeline-item--open reveal" data-reveal>
-      <span class="timeline-time">...</span>
-      <span class="timeline-dot" aria-hidden="true"></span>
-      <span class="timeline-text">رقص، تا پاسی از شب</span>
-    </li>
-  </ol>
-</section>
+    <!-- ============ PROGRAM / TIMELINE ============ -->
+    <section class="section timeline-section" id="program">
+      <p class="eyebrow reveal" data-reveal>برنامه شب</p>
+      <h2 class="section-title reveal" data-reveal>از غروب تا نیمه‌شب</h2>
 
-<!-- ============ LOCATION ============ -->
-<section class="section location-section" id="location">
-  <p class="eyebrow reveal" data-reveal>لوکیشن</p>
-  <h2 class="section-title reveal" data-reveal>عمارت لیان</h2>
-  <p class="location-address reveal" data-reveal>ابتدای جاده ملایر، آبشینه، عمارت لیان</p>
+      <ol class="timeline">
+        <li class="timeline-item reveal" data-reveal>
+          <span class="timeline-time">۱۹:۰۰</span>
+          <span class="timeline-dot" aria-hidden="true">
+            <img
+              src="./assets/icons/rings.png"
+              alt=""
+              width="20px"
+              height="20px"
+            />
+          </span>
+          <span class="timeline-text">جشن عقد</span>
+        </li>
+        <li class="timeline-item reveal" data-reveal>
+          <span class="timeline-time">۲۰:۰۰</span>
+          <span class="timeline-dot" aria-hidden="true"
+            ><img
+              src="./assets/icons/camera.png"
+              alt=""
+              width="20px"
+              height="20px"
+          /></span>
+          <span class="timeline-text">عکاسی</span>
+        </li>
+        <li class="timeline-item reveal" data-reveal>
+          <span class="timeline-time">۲۱:۰۰</span>
+          <span class="timeline-dot" aria-hidden="true"
+            ><img
+              src="./assets/icons/dish.png"
+              alt=""
+              width="20px"
+              height="20px"
+          /></span>
+          <span class="timeline-text">شام و پذیرایی</span>
+        </li>
+        <li class="timeline-item timeline-item--open reveal" data-reveal>
+          <span class="timeline-time">...</span>
+          <span class="timeline-dot" aria-hidden="true"
+            ><img
+              src="./assets/icons/wine.png"
+              alt=""
+              width="20px"
+              height="20px"
+          /></span>
+          <span class="timeline-text">رقص، تا پاسی از شب</span>
+        </li>
+      </ol>
+    </section>
 
-  <div class="map-frame reveal" data-reveal>
-    <iframe
-      title="نقشه محل برگزاری مراسم"
-      src="https://www.google.com/maps?q=%D8%A2%D8%A8%D8%B4%DB%8C%D9%86%D9%87%20%D8%B9%D9%85%D8%A7%D8%B1%D8%AA%20%D9%84%DB%8C%D8%A7%D9%86&output=embed"
-      loading="lazy"
-      referrerpolicy="no-referrer-when-downgrade">
-    </iframe>
-  </div>
+    <!-- ============ LOCATION ============ -->
+    <section class="section location-section" id="location">
+      <p class="eyebrow reveal" data-reveal>لوکیشن</p>
+      <h2 class="section-title reveal" data-reveal>عمارت لیان</h2>
+      <p class="location-address reveal" data-reveal>
+        ابتدای جاده ملایر، آبشینه، عمارت لیان
+      </p>
 
-  <div class="map-links reveal" data-reveal>
-    <a class="btn-outline" href="https://nshn.ir/16rbstaCe5mRu2" target="_blank" rel="noopener">
-      مسیریابی در نشان
-    </a>
-    <a class="btn-outline btn-outline--ghost"
-       href="https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%A8%D8%B4%DB%8C%D9%86%D9%87%20%D8%B9%D9%85%D8%A7%D8%B1%D8%AA%20%D9%84%DB%8C%D8%A7%D9%86"
-       target="_blank" rel="noopener">
-      مسیریابی در گوگل‌مپس
-    </a>
-  </div>
-</section>
+      <div class="map-frame reveal" data-reveal>
+        <iframe
+          title="نقشه محل برگزاری مراسم"
+          src="https://www.google.com/maps?q=%D8%A2%D8%A8%D8%B4%DB%8C%D9%86%D9%87%20%D8%B9%D9%85%D8%A7%D8%B1%D8%AA%20%D9%84%DB%8C%D8%A7%D9%86&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
 
-<!-- ============ RSVP / ABSENCE ============ -->
-<section class="section rsvp-section" id="rsvp">
-  <div class="ring-mark ring-mark--sm reveal" data-reveal aria-hidden="true">
-    <svg viewBox="0 0 100 60" fill="none">
-      <circle cx="38" cy="30" r="20" stroke="currentColor" stroke-width="1"/>
-      <circle cx="62" cy="30" r="20" stroke="currentColor" stroke-width="1"/>
-    </svg>
-  </div>
-  <p class="eyebrow reveal" data-reveal>اگر نمی‌توانید بیایید</p>
-  <h2 class="section-title reveal" data-reveal>در صورتی که افتخار میزبانی شما را نداریم لطفا اطلاع دهید</h2>
-  <p class="rsvp-copy reveal" data-reveal>خوشحال می‌شویم بدانیم، برای هماهنگی بهتر مراسم</p>
+      <div class="map-links reveal" data-reveal>
+        <a
+          class="btn-outline"
+          href="https://nshn.ir/16rbstaCe5mRu2"
+          target="_blank"
+          rel="noopener"
+        >
+          مسیریابی در نشان
+        </a>
+        <a
+          class="btn-outline btn-outline--ghost"
+          href="https://www.google.com/maps/search/?api=1&query=%D8%A2%D8%A8%D8%B4%DB%8C%D9%86%D9%87%20%D8%B9%D9%85%D8%A7%D8%B1%D8%AA%20%D9%84%DB%8C%D8%A7%D9%86"
+          target="_blank"
+          rel="noopener"
+        >
+          مسیریابی در گوگل‌مپس
+        </a>
+      </div>
+    </section>
 
-  <a class="phone-link reveal" data-reveal href="tel:+989124136731" dir="ltr">+98 912 413 6731</a>
-  <p class="rsvp-name reveal" data-reveal>الماسی</p>
-</section>
+    <!-- ============ RSVP / ABSENCE ============ -->
+    <section class="section rsvp-section" id="rsvp">
+      <!-- <div
+        class="ring-mark ring-mark--sm reveal"
+        data-reveal
+        aria-hidden="true"
+      >
+        <svg viewBox="0 0 100 60" fill="none">
+          <circle
+            cx="38"
+            cy="30"
+            r="20"
+            stroke="currentColor"
+            stroke-width="1"
+          />
+          <circle
+            cx="62"
+            cy="30"
+            r="20"
+            stroke="currentColor"
+            stroke-width="1"
+          />
+        </svg>
+      </div> -->
+      <!-- <p class="eyebrow reveal" data-reveal>اگر نمی‌توانید بیایید</p> -->
+      <h2 class="section-title reveal" data-reveal>
+        در صورتی که افتخار میزبانی شمارو نداریم لطفا تا ۳۰ ام مرداد ماه اطلاع
+        دهید.
+      </h2>
+      <!-- <p class="rsvp-copy reveal" data-reveal>
+        خوشحال می‌شویم بدانیم، برای هماهنگی بهتر مراسم
+      </p> -->
 
-<!-- ============ THANK YOU / CLOSING ============ -->
-<section class="section closing-section" id="closing">
-  <div class="ring-mark ring-mark--closing reveal" data-reveal aria-hidden="true">
-    <svg viewBox="0 0 160 100" fill="none">
-      <circle cx="62" cy="50" r="34" stroke="currentColor" stroke-width="1"/>
-      <circle cx="98" cy="50" r="34" stroke="currentColor" stroke-width="1"/>
-    </svg>
-  </div>
+      <a
+        class="phone-link reveal"
+        data-reveal
+        href="tel:+989123255886"
+        dir="ltr"
+        >+98 912 325 5886</a
+      >
+      <p class="rsvp-name reveal" data-reveal>الماسی</p>
+    </section>
 
-  <p class="closing-line reveal" data-reveal>حضور سبز شما، بزرگ‌ترین هدیه آن شب است</p>
-  <h2 class="closing-title reveal" data-reveal>دوست داریم در کنارمان باشید</h2>
+    <!-- ============ THANK YOU / CLOSING ============ -->
+    <section class="section closing-section" id="closing">
+      <div
+        class="ring-mark ring-mark--closing reveal"
+        data-reveal
+        aria-hidden="true"
+      >
+        <svg viewBox="0 0 160 100" fill="none">
+          <circle
+            cx="62"
+            cy="50"
+            r="34"
+            stroke="currentColor"
+            stroke-width="1"
+          />
+          <circle
+            cx="98"
+            cy="50"
+            r="34"
+            stroke="currentColor"
+            stroke-width="1"
+          />
+        </svg>
+      </div>
 
-  <p class="closing-sign reveal" data-reveal>با احترام و عشق</p>
-  <p class="closing-names reveal" data-reveal>نگین و محمد‌مهدی</p>
-</section>
+      <p class="closing-line reveal" data-reveal>
+        حضور سبز شما، بزرگ‌ترین هدیه آن شب است
+      </p>
+      <h2 class="closing-title reveal" data-reveal>
+        دوست داریم در کنارمان باشید
+      </h2>
 
-<script src="script.js"></script>
-</body>
+      <p class="closing-sign reveal" data-reveal>با احترام و عشق</p>
+      <p class="closing-names reveal" data-reveal>نگین و محمد‌مهدی</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
 </html>
